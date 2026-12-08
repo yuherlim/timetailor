@@ -27,7 +27,7 @@ class GeminiService {
 
     // Configure the Generative Model
     final model = GenerativeModel(
-      model: 'gemini-1.5-flash', // Ensure this matches your chosen model
+      model: 'gemini-flash-lite-latest',
       apiKey: apiKey,
     );
 
